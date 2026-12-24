@@ -47,3 +47,8 @@ changelog entry.
 - On Wayland, add `ActiveEventLoopExtWayland::clipboard` and `platform::wayland::Clipboard`, which
   read and write text on the clipboard through winit's data device, so toolkits don't need to bind
   a second one.
+
+### Fixed
+
+- On X11, files dropped before their source has sent the list of them are no longer lost, and the
+  list of an earlier drag is no longer taken for that of a later one.
